@@ -1,1 +1,1 @@
-If you're brand new to the Raspberry Pi, you are at the right page.
+Raspberry Pi runs on the Linux operating system which can be fairly intimidating to new users. 
