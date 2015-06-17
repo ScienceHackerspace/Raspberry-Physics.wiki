@@ -11,3 +11,5 @@ The Pi really shines in it's compactness, and the fact that it requires no other
 Jump to one of our pages:
 
 * [Getting Started](https://github.com/ScienceHackerspace/Raspberry-Physics/wiki/Getting-Started)
+* [Programming with the Pi](https://github.com/ScienceHackerspace/Raspberry-Physics/wiki/Programming-with-the-Pi)
+* [Sensors](https://github.com/ScienceHackerspace/Raspberry-Physics/wiki/Sensors)
