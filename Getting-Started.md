@@ -1,0 +1,1 @@
+If you're brand new to the Raspberry Pi, you are at the right page.
