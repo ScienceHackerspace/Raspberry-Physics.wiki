@@ -7,5 +7,7 @@ The Raspberry Pi is a credit-card sized, fully functional computer. The purposes
 The Pi really shines in it's compactness, and the fact that it requires no other electronics or input to run. Much of the code present in this repository is used to allow the Pi to be used in scientific experiments. With an assortment of sensors available to purchase for a Pi, it can be turned into an extremely powerful data collection device.
 
 ## How to get started
+
 Jump to one of our pages:
-*
+
+* [Getting Started](https://github.com/ScienceHackerspace/Raspberry-Physics/wiki/Getting-Started)
